@@ -3,6 +3,7 @@
 use App\Http\Controllers\LeverancierController;
 use App\Http\Controllers\MagazijnController;
 use App\Http\Controllers\ProfileController;
+use App\Http\Controllers\WijzigenLeverancierController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -28,7 +29,12 @@ Route::middleware('auth')->group(function () {
     Route::get('/leveranciers/{leverancierId}/producten', [LeverancierController::class, 'producten'])->name('leverancier.producten');
     Route::get('/leveranciers/{leverancierId}/producten/{productId}/levering', [LeverancierController::class, 'leveringCreate'])->name('leverancier.levering.create');
     Route::post('/leveranciers/{leverancierId}/producten/{productId}/levering', [LeverancierController::class, 'leveringStore'])->name('leverancier.levering.store');
+
+    // Opdracht 03 routes - Wijzigen Leveranciers
+    Route::get('/wijzigen-leveranciers', [WijzigenLeverancierController::class, 'index'])->name('wijzigen-leveranciers.index');
+    Route::get('/wijzigen-leveranciers/{id}', [WijzigenLeverancierController::class, 'show'])->name('wijzigen-leveranciers.show');
+    Route::get('/wijzigen-leveranciers/{id}/edit', [WijzigenLeverancierController::class, 'edit'])->name('wijzigen-leveranciers.edit');
+    Route::put('/wijzigen-leveranciers/{id}', [WijzigenLeverancierController::class, 'update'])->name('wijzigen-leveranciers.update');
 });
 
 require __DIR__.'/auth.php';
-

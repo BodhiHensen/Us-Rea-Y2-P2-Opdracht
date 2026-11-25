@@ -21,6 +21,9 @@
                     <x-nav-link :href="route('leverancier.index')" :active="request()->routeIs('leverancier.*')">
                         {{ __('Overzicht Leveranciers') }}
                     </x-nav-link>
+                    <x-nav-link :href="route('wijzigen-leveranciers.index')" :active="request()->routeIs('wijzigen-leveranciers.*')">
+                        {{ __('Wijzigen Leveranciers') }}
+                    </x-nav-link>
                 </div>
             </div>
 
@@ -81,6 +84,9 @@
             </x-responsive-nav-link>
             <x-responsive-nav-link :href="route('leverancier.index')" :active="request()->routeIs('leverancier.*')">
                 {{ __('Overzicht Leveranciers') }}
+            </x-responsive-nav-link>
+            <x-responsive-nav-link :href="route('wijzigen-leveranciers.index')" :active="request()->routeIs('wijzigen-leveranciers.*')">
+                {{ __('Wijzigen Leveranciers') }}
             </x-responsive-nav-link>
         </div>
 

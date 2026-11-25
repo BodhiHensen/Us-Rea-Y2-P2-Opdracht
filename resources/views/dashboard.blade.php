@@ -10,7 +10,7 @@
             <div class="bg-white dark:bg-gray-800 overflow-hidden shadow-sm sm:rounded-lg">
                 <div class="p-6 text-gray-900 dark:text-gray-100">
                     <p class="text-lg font-medium mb-4">{{ __("Welkom bij het Jamin Magazijnbeheersysteem!") }}</p>
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
                         <a href="{{ route('magazijn.index') }}" class="block p-5 bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-800 rounded-lg hover:bg-blue-100 dark:hover:bg-blue-900/40 transition">
                             <h3 class="text-base font-bold text-blue-900 dark:text-blue-200 mb-1 flex items-center">
                                 <svg class="w-5 h-5 me-2 text-blue-600 dark:text-blue-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -28,6 +28,15 @@
                                 Overzicht Leveranciers
                             </h3>
                             <p class="text-sm text-amber-700 dark:text-amber-300">Bekijk leveranciers, geleverde producten en voeg nieuwe leveringen toe.</p>
+                        </a>
+                        <a href="{{ route('wijzigen-leveranciers.index') }}" class="block p-5 bg-purple-50 dark:bg-purple-950/40 border border-purple-200 dark:border-purple-800 rounded-lg hover:bg-purple-100 dark:hover:bg-purple-900/40 transition">
+                            <h3 class="text-base font-bold text-purple-900 dark:text-purple-200 mb-1 flex items-center">
+                                <svg class="w-5 h-5 me-2 text-purple-600 dark:text-purple-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="m16.862 4.487 1.687-1.688a1.875 1.875 0 1 1 2.652 2.652L6.832 19.82a4.5 4.5 0 0 1-1.897 1.13l-2.685.8.8-2.685a4.5 4.5 0 0 1 1.13-1.897L16.863 4.487Zm0 0L19.5 7.125" />
+                                </svg>
+                                Wijzigen Leveranciers
+                            </h3>
+                            <p class="text-sm text-purple-700 dark:text-purple-300">Bekijk leverancierdetails en werk contactgegevens en adresgegevens bij.</p>
                         </a>
                     </div>
                 </div>

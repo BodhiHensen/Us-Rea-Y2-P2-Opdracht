@@ -53,6 +53,7 @@ class DatabaseSeeder extends Seeder
             MagazijnSeeder::class,
             ProductPerAllergeenSeeder::class,
             ProductPerLeverancierSeeder::class,
+            StoredProcedureSeeder::class,
         ]);
     }
 }

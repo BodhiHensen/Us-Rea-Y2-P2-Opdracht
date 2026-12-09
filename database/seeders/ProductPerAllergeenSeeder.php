@@ -23,6 +23,7 @@ class ProductPerAllergeenSeeder extends Seeder
             ['Id' => 10, 'ProductId' => 13, 'AllergeenId' => 1],
             ['Id' => 11, 'ProductId' => 13, 'AllergeenId' => 4],
             ['Id' => 12, 'ProductId' => 13, 'AllergeenId' => 5],
+            ['Id' => 13, 'ProductId' => 14, 'AllergeenId' => 5],
         ];
 
         foreach ($ppa as $item) {

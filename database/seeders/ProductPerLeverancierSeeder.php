@@ -28,6 +28,7 @@ class ProductPerLeverancierSeeder extends Seeder
             ['Id' => 15, 'LeverancierId' => 5, 'ProductId' => 11, 'DatumLevering' => '2024-11-19', 'Aantal' => 60, 'DatumEerstVolgendeLevering' => '2024-11-26'],
             ['Id' => 16, 'LeverancierId' => 5, 'ProductId' => 12, 'DatumLevering' => '2024-11-11', 'Aantal' => 45, 'DatumEerstVolgendeLevering' => null],
             ['Id' => 17, 'LeverancierId' => 5, 'ProductId' => 13, 'DatumLevering' => '2024-11-12', 'Aantal' => 23, 'DatumEerstVolgendeLevering' => null],
+            ['Id' => 18, 'LeverancierId' => 7, 'ProductId' => 14, 'DatumLevering' => '2023-04-14', 'Aantal' => 20, 'DatumEerstVolgendeLevering' => null],
         ];
 
         foreach ($ppl as $item) {

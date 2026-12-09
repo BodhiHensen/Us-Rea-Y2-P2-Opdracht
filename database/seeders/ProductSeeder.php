@@ -24,6 +24,7 @@ class ProductSeeder extends Seeder
             ['Id' => 11, 'Naam' => 'Drop Munten', 'Barcode' => '8719587322345', 'IsActief' => 1],
             ['Id' => 12, 'Naam' => 'Kruis Drop', 'Barcode' => '8719587322265'],
             ['Id' => 13, 'Naam' => 'Zoute Ruitjes', 'Barcode' => '8719587323256'],
+            ['Id' => 14, 'Naam' => "Drop ninja's", 'Barcode' => '8719587323277'],
         ];
 
         foreach ($products as $product) {

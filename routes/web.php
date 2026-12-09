@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\LeverancierController;
 use App\Http\Controllers\MagazijnController;
+use App\Http\Controllers\OverzichtAllergenenController;
 use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\WijzigenLeverancierController;
 use Illuminate\Support\Facades\Route;
@@ -35,6 +36,10 @@ Route::middleware('auth')->group(function () {
     Route::get('/wijzigen-leveranciers/{id}', [WijzigenLeverancierController::class, 'show'])->name('wijzigen-leveranciers.show');
     Route::get('/wijzigen-leveranciers/{id}/edit', [WijzigenLeverancierController::class, 'edit'])->name('wijzigen-leveranciers.edit');
     Route::put('/wijzigen-leveranciers/{id}', [WijzigenLeverancierController::class, 'update'])->name('wijzigen-leveranciers.update');
+
+    // Opdracht 04 routes - Overzicht Allergenen
+    Route::get('/overzicht-allergenen', [OverzichtAllergenenController::class, 'index'])->name('overzicht-allergenen.index');
+    Route::get('/overzicht-allergenen/product/{productId}/leverancier', [OverzichtAllergenenController::class, 'leverancier'])->name('overzicht-allergenen.leverancier');
 });
 
 require __DIR__.'/auth.php';

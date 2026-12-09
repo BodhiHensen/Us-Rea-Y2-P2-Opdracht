@@ -10,7 +10,7 @@
             <div class="bg-white dark:bg-gray-800 overflow-hidden shadow-sm sm:rounded-lg">
                 <div class="p-6 text-gray-900 dark:text-gray-100">
                     <p class="text-lg font-medium mb-4">{{ __("Welkom bij het Jamin Magazijnbeheersysteem!") }}</p>
-                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
                         <a href="{{ route('magazijn.index') }}" class="block p-5 bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-800 rounded-lg hover:bg-blue-100 dark:hover:bg-blue-900/40 transition">
                             <h3 class="text-base font-bold text-blue-900 dark:text-blue-200 mb-1 flex items-center">
                                 <svg class="w-5 h-5 me-2 text-blue-600 dark:text-blue-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -37,6 +37,15 @@
                                 Wijzigen Leveranciers
                             </h3>
                             <p class="text-sm text-purple-700 dark:text-purple-300">Bekijk leverancierdetails en werk contactgegevens en adresgegevens bij.</p>
+                        </a>
+                        <a href="{{ route('overzicht-allergenen.index') }}" class="block p-5 bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 rounded-lg hover:bg-emerald-100 dark:hover:bg-emerald-900/40 transition">
+                            <h3 class="text-base font-bold text-emerald-900 dark:text-emerald-200 mb-1 flex items-center">
+                                <svg class="w-5 h-5 me-2 text-emerald-600 dark:text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z" />
+                                </svg>
+                                Overzicht Allergenen
+                            </h3>
+                            <p class="text-sm text-emerald-700 dark:text-emerald-300">Bekijk producten met allergenen en bijbehorende leveranciergegevens.</p>
                         </a>
                     </div>
                 </div>
